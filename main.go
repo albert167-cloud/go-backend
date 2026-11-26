@@ -8,7 +8,7 @@
 // It's important that you do not hard code the API key in your code (this could be a security risk). Instead create a file in the same directory as your main file called .env and add the following contents:
 
 // API_KEY="your-api-key"
-// add comments in between the codes 
+// add comments in between the codes
 
 package main
 
